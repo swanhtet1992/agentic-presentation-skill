@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Sidebar Nav — Theme B</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden}
+  body{background:radial-gradient(ellipse at 80% 50%,#044386 0%,#0C315E 75%);color:#fff;font-family:var(--generic-font-family);position:relative}
+  .wrap{display:grid;grid-template-columns:280px 1fr;height:100%;padding-bottom:60px;box-sizing:border-box;gap:32px}
+  .side{padding:64px 0 64px 40px;display:flex;flex-direction:column;gap:12px;background:linear-gradient(180deg,rgba(13,74,138,0.4) 0%,rgba(13,74,138,0) 100%);position:relative}
+  .side-label{font-size:11px;letter-spacing:0.12em;color:#7EB8E8;text-transform:uppercase;font-weight:700;margin-bottom:10px}
+  .tab{background:rgba(13,74,138,0.45);border:1px solid rgba(175,205,238,0.2);border-radius:10px;padding:14px 16px;position:relative;color:#AFCDEE}
+  .tab.active{background:rgba(13,74,138,0.95);border-color:rgba(175,205,238,0.55);color:#fff}
+  .tab.active::after{content:"▶";position:absolute;right:-16px;top:50%;transform:translateY(-52%);color:#5BA3D9;font-size:22px;line-height:1}
+  .tk{font-weight:700;font-size:14px}
+  .td{font-size:11px;margin-top:3px;opacity:0.85;line-height:1.4}
+  .main{padding:64px 80px 40px 0;position:relative}
+  .label{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#7EB8E8;margin-bottom:10px}
+  h1{font-weight:900;font-size:42px;line-height:1.05;margin:0 0 28px;max-width:720px}
+  .content-box{border:1px dotted rgba(175,205,238,0.6);border-radius:14px;padding:32px}
+  .content-box p{font-size:16px;line-height:1.55;margin:0 0 14px}
+  .content-box p:last-child{margin:0}
+  .content-box strong{font-weight:700}
+  .content-box .accent{color:#AFCDEE}
+  .footer{position:absolute;left:0;right:0;bottom:0;border-top:1px solid rgba(175,205,238,0.4);padding:12px 80px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#AFCDEE;z-index:3}
+  .footer .pg{font-weight:900;color:#fff;margin-right:12px}
+  .footer img{height:22px}
+</style></head>
+<body>
+<div class="wrap">
+  <aside class="side">
+    <div class="side-label">Strategy pillars</div>
+    <div class="tab active"><div class="tk">Care delivery</div><div class="td">Streamlining clinical operations</div></div>
+    <div class="tab"><div class="tk">Pharmacy</div><div class="td">Integrated benefits at scale</div></div>
+    <div class="tab"><div class="tk">Health Care Benefits</div><div class="td">Members where they are</div></div>
+    <div class="tab"><div class="tk">Retail</div><div class="td">Neighborhood footprint</div></div>
+  </aside>
+  <div class="main">
+    <div class="label">PILLAR 01</div>
+    <h1>Care delivery, redesigned.</h1>
+    <div class="content-box">
+      <p><span class="accent">Streamlining</span> <strong>clinical operations</strong> through a single platform that coordinates primary care, behavioral health, and home health across 52M annual visits.</p>
+      <p><span class="accent">Closing gaps</span> in <strong>chronic condition management</strong> — reducing avoidable admissions by 14% in 2025 within the MA population.</p>
+      <p><span class="accent">Partnering with</span> <strong>9,000+ retail locations</strong> to deliver care in the communities members already visit.</p>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <div><span class="pg">19</span> ©2026 Generic and/or one of its affiliates. Confidential and proprietary.</div>
+  <img src="../assets/heart-logo-white.svg">
+</div>
+</body></html>

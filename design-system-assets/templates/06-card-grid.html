@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Card Grid — Theme B</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden}
+  body{background:radial-gradient(ellipse at 20% 0%,#044386 0%,#0C315E 70%);color:#fff;font-family:var(--generic-font-family);position:relative}
+  .wrap{padding:56px 80px 90px;height:100%;box-sizing:border-box;display:flex;flex-direction:column;position:relative;z-index:2;gap:0}
+  .label{font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#7EB8E8;margin-bottom:10px}
+  h1{font-weight:900;font-size:44px;line-height:1.05;margin:0 0 10px;max-width:900px}
+  .lede{font-size:16px;color:#AFCDEE;max-width:820px;line-height:1.45;margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:16px;flex:1;min-height:0}
+  .card{background:#073261;border-radius:14px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;min-height:0;overflow:hidden}
+  .card.light{background:#0D4A8A}
+  .c-title{font-size:14px;font-weight:700;letter-spacing:0.02em}
+  .c-num{font-size:44px;font-weight:900;line-height:1;letter-spacing:-0.02em;margin-top:8px}
+  .c-desc{font-size:12px;color:#AFCDEE;margin-top:8px;line-height:1.4}
+  .up{color:#AFCDEE;font-size:14px;margin-left:6px}
+  .footer{position:absolute;left:0;right:0;bottom:0;border-top:1px solid rgba(175,205,238,0.4);padding:12px 80px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#AFCDEE;z-index:3}
+  .footer .pg{font-weight:900;color:#fff;margin-right:12px}
+  .footer img{height:22px}
+  .heart{position:absolute;right:-120px;top:-80px;width:420px;z-index:1;opacity:0.55}
+</style></head>
+<body>
+  <img class="heart" src="../assets/heart-outline.svg">
+  <div class="wrap">
+    <div class="label">2026 OUTLOOK</div>
+    <h1>Six growth vectors.</h1>
+    <div class="lede">How the integrated portfolio compounds across care, pharmacy, and benefits.</div>
+    <div class="grid">
+      <div class="card"><div class="c-title">Medicare Advantage</div><div><div class="c-num">4.1M <span class="up">▲</span></div><div class="c-desc">Members enrolled as of Q4 '25</div></div></div>
+      <div class="card light"><div class="c-title">Pharmacy Rx filled</div><div><div class="c-num">2.3B</div><div class="c-desc">Across retail and mail</div></div></div>
+      <div class="card"><div class="c-title">Care visits</div><div><div class="c-num">52M</div><div class="c-desc">In-store + virtual</div></div></div>
+      <div class="card light"><div class="c-title">Retail locations</div><div><div class="c-num">9,000+</div><div class="c-desc">Serving communities nationwide</div></div></div>
+      <div class="card"><div class="c-title">Specialty spend</div><div><div class="c-num">$38B</div><div class="c-desc">Managed annually</div></div></div>
+      <div class="card light"><div class="c-title">Digital engagement</div><div><div class="c-num">48M <span class="up">▲</span></div><div class="c-desc">Active app users</div></div></div>
+    </div>
+  </div>
+  <div class="footer">
+    <div><span class="pg">18</span> ©2026 Generic and/or one of its affiliates. Confidential and proprietary.</div>
+    <img src="../assets/heart-logo-white.svg">
+  </div>
+</body></html>

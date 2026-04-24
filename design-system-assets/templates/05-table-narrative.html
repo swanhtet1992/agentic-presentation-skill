@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Table + Narrative — Theme A</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden}
+  body{background:#F2F2F2;color:#3E3E3E;font-family:var(--generic-font-family)}
+  .wrap{padding:56px 80px 80px;height:100%;box-sizing:border-box;display:grid;grid-template-columns:1.55fr 1fr;gap:56px;position:relative}
+  .label{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#CC0000;margin-bottom:8px}
+  h1{font-weight:900;font-size:36px;line-height:1.1;margin:0 0 22px}
+  .sec{font-size:14px;font-weight:700;color:#CC0000;margin:12px 0 4px}
+  .sec::before{content:"▶ ";font-size:0.7em;position:relative;top:-2px}
+  table{width:100%;border-collapse:collapse;margin-bottom:14px}
+  th{font-weight:700;color:#CC0000;font-size:13px;text-align:right;padding:8px 10px;border-bottom:1px solid #DDDDDD}
+  th:first-child{text-align:left}
+  td{font-size:13px;padding:9px 10px;border-bottom:1px solid #DDDDDD;text-align:right}
+  td:first-child{text-align:left}
+  tr.sub td:first-child{padding-left:24px;color:#737373}
+  tr.total td{font-weight:700}
+  /* Right panel */
+  .panel h2{font-size:20px;font-weight:700;color:#CC0000;margin:0 0 16px;display:flex;align-items:center;gap:10px}
+  .panel h2 img{height:22px}
+  .panel p{font-size:13px;line-height:1.55;margin:0;padding:12px 0;border-bottom:1px solid #DDDDDD}
+  .panel p:last-child{border:0}
+  .panel p strong{font-weight:700}
+  .footer{position:absolute;left:80px;right:80px;bottom:24px;border-top:2px solid #CC0000;padding-top:10px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#737373}
+  .footer .pg{font-weight:900;color:#3E3E3E;margin-right:12px}
+  .footer img{height:26px}
+</style></head>
+<body>
+<div class="wrap">
+  <div>
+    <div class="label">HEALTH CARE BENEFITS</div>
+    <h1>Quarterly performance</h1>
+    <div class="sec">Quarter Results</div>
+    <table>
+      <thead><tr><th>$ in millions</th><th>Q4 '25</th><th>Q4 '24</th><th>Δ</th></tr></thead>
+      <tbody>
+        <tr class="total"><td>Total revenue</td><td>26,842</td><td>23,934</td><td>+12.1%</td></tr>
+        <tr class="sub"><td>Government</td><td>18,120</td><td>16,002</td><td>+13.2%</td></tr>
+        <tr class="sub"><td>Commercial</td><td>8,722</td><td>7,932</td><td>+10.0%</td></tr>
+        <tr class="total"><td>Adjusted operating income</td><td>1,214</td><td>984</td><td>+23.4%</td></tr>
+      </tbody>
+    </table>
+    <div class="sec">Full Year</div>
+    <table>
+      <thead><tr><th>$ in millions</th><th>FY '25</th><th>FY '24</th><th>Δ</th></tr></thead>
+      <tbody>
+        <tr class="total"><td>Total revenue</td><td>104,610</td><td>93,220</td><td>+12.2%</td></tr>
+        <tr class="total"><td>Adjusted operating income</td><td>4,873</td><td>4,012</td><td>+21.5%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="panel">
+    <h2><img src="../assets/heart-logo.svg">Business highlights</h2>
+    <p>Reported a <strong>fourth consecutive quarter of strong results</strong> driven by the strength of our integrated portfolio and disciplined execution across segments.</p>
+    <p>Medicare Advantage membership <strong>grew to 4.1M</strong>, reflecting sustained demand and strong retention in core markets.</p>
+    <p>Commercial medical cost ratio improved <strong>120 bps</strong> year over year, supported by pharmacy integration savings.</p>
+    <p>Raising full-year 2026 guidance; expect <strong>mid-single-digit</strong> adjusted EPS growth.</p>
+  </div>
+</div>
+<div class="footer">
+  <div><span class="pg">06</span> ©2026 Generic and/or one of its affiliates. Confidential and proprietary.</div>
+  <img src="../assets/logo-lockup.svg">
+</div>
+</body></html>

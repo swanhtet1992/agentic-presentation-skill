@@ -1,0 +1,56 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Three-column stat strip — Theme A</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;width:1280px;height:720px;overflow:hidden}
+  body{background:#F2F2F2;color:#3E3E3E;font-family:var(--generic-font-family);position:relative}
+  .wrap{padding:72px 80px 100px;height:100%;box-sizing:border-box;display:flex;flex-direction:column;position:relative;z-index:2}
+  .header{max-width:880px;margin-bottom:36px}
+  .label{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#CC0000;margin-bottom:10px}
+  h1{font-weight:900;font-size:42px;line-height:1.05;margin:0 0 14px}
+  .lede{font-size:17px;color:#737373;line-height:1.5;max-width:700px}
+  .strip{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px;padding-top:28px;border-top:1px solid #DDDDDD}
+  .stat .top{font-size:13px;color:#737373;margin-bottom:6px}
+  .stat .big{font-weight:900;font-size:76px;line-height:1;letter-spacing:-0.025em;color:#3E3E3E}
+  .stat .bar{width:44px;height:3px;background:#CC0000;margin:18px 0 12px}
+  .stat .desc{font-size:14px;line-height:1.45;max-width:300px}
+  .stat .desc strong{font-weight:700}
+  .watermark{position:absolute;right:-60px;top:-40px;width:320px;opacity:0.12}
+  .footer{position:absolute;left:0;right:0;bottom:0;border-top:2px solid #CC0000;padding:12px 80px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#737373;z-index:3}
+  .footer .pg{font-weight:900;color:#3E3E3E;margin-right:12px}
+  .footer img{height:28px}
+</style></head>
+<body>
+  <img class="watermark" src="../assets/heart-logo.svg">
+  <div class="wrap">
+    <div class="header">
+      <div class="label">SERVING AMERICA'S HEALTH</div>
+      <h1>Reach, at scale.</h1>
+      <div class="lede">Our integrated portfolio touches more than <strong>100M Americans</strong> across benefits, pharmacy, and care — every day.</div>
+    </div>
+    <div class="strip">
+      <div class="stat">
+        <div class="top">Lives touched</div>
+        <div class="big">100M+</div>
+        <div class="bar"></div>
+        <div class="desc">Across <strong>all 50 states</strong> through benefits, pharmacy, and retail health</div>
+      </div>
+      <div class="stat">
+        <div class="top">Rx filled</div>
+        <div class="big">2.3B</div>
+        <div class="bar"></div>
+        <div class="desc">Dispensed in <strong>retail and mail</strong> channels in 2025</div>
+      </div>
+      <div class="stat">
+        <div class="top">Visits</div>
+        <div class="big">52M</div>
+        <div class="bar"></div>
+        <div class="desc"><strong>In-store and virtual</strong> clinical visits in 2025</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <div><span class="pg">03</span> ©2026 Generic and/or one of its affiliates. Confidential and proprietary.</div>
+    <img src="../assets/logo-lockup.svg">
+  </div>
+</body></html>

@@ -1,0 +1,233 @@
+/* ============================================================
+   Generic Design System — Colors & Type
+   Extracted from Q4 2025 Earnings & 2025 Investor Day decks
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,700;0,6..12,900&display=swap');
+
+:root {
+  /* -------- Theme A — Light (Earnings / Quarterly) -------- */
+  --generic-a-bg:              #F2F2F2;
+  --generic-a-surface:         #FFFFFF;
+  --generic-a-text:            #3E3E3E;
+  --generic-a-text-secondary:  #737373;
+  --generic-a-divider:         #DDDDDD;
+  --generic-a-accent:          #CC0000;
+  --generic-a-accent-light:    #DCB2B2;
+  --generic-a-watermark:       rgba(232, 232, 232, 0.6);
+
+  /* -------- Theme B — Dark Blue (Investor Day / Strategic) -------- */
+  --generic-b-bg:              #0C315E;
+  --generic-b-bg-gradient:     #044386;
+  --generic-b-card:            #073261;
+  --generic-b-card-light:      #0D4A8A;
+  --generic-b-text:            #FFFFFF;
+  --generic-b-text-accent:     #AFCDEE;
+  --generic-b-text-label:      #7EB8E8;
+  --generic-b-divider:         rgba(175, 205, 238, 0.6);
+  --generic-b-heart-stroke:    #2A5B8F;
+  --generic-b-arrow:           #5BA3D9;
+  --generic-b-up:              #AFCDEE;   /* positive / tailwind */
+  --generic-b-down:            #E8A598;   /* negative / headwind, salmon */
+
+  /* -------- Shared brand -------- */
+  --generic-red:               #CC0000;
+
+  /* -------- Type system -------- */
+  --generic-font-family: 'Nunito Sans', 'Graphik', 'Avenir Next', system-ui, sans-serif;
+  --generic-fw-regular: 400;
+  --generic-fw-bold:    700;
+  --generic-fw-black:   900;
+
+  /* Base type scale (pt values approximate @ 1920×1080) */
+  --generic-fs-footer:    9pt;
+  --generic-fs-footnote:  10pt;
+  --generic-fs-body:      16pt;
+  --generic-fs-label:     14pt;
+  --generic-fs-col-head:  18pt;
+  --generic-fs-h2:        28pt;
+  --generic-fs-h1:        40pt;
+  --generic-fs-kpi:       64pt;
+
+  /* Letter tracking */
+  --generic-tracking-caps: 0.08em;
+
+  /* -------- Spacing, radii -------- */
+  --generic-radius-card:   12px;
+  --generic-radius-card-lg: 16px;
+  --generic-radius-circle: 50%;
+
+  --generic-space-1: 4px;
+  --generic-space-2: 8px;
+  --generic-space-3: 12px;
+  --generic-space-4: 16px;
+  --generic-space-5: 20px;
+  --generic-space-6: 24px;
+  --generic-space-8: 32px;
+  --generic-space-10: 40px;
+  --generic-space-12: 48px;
+  --generic-space-16: 64px;
+  --generic-space-20: 80px;
+
+  /* Slide grid */
+  --generic-slide-margin-x: 80px;
+  --generic-slide-margin-y: 64px;
+}
+
+/* ============================================================
+   Semantic type classes
+   ============================================================ */
+
+.g-font           { font-family: var(--generic-font-family); }
+
+.g-h1 {
+  font-family: var(--generic-font-family);
+  font-weight: var(--generic-fw-black);
+  font-size: var(--generic-fs-h1);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.g-h2 {
+  font-family: var(--generic-font-family);
+  font-weight: var(--generic-fw-bold);
+  font-size: var(--generic-fs-h2);
+  line-height: 1.15;
+}
+
+.g-label {
+  font-family: var(--generic-font-family);
+  font-weight: var(--generic-fw-bold);
+  font-size: var(--generic-fs-label);
+  text-transform: uppercase;
+  letter-spacing: var(--generic-tracking-caps);
+  line-height: 1.2;
+}
+
+.g-col-head {
+  font-family: var(--generic-font-family);
+  font-weight: var(--generic-fw-bold);
+  font-size: var(--generic-fs-col-head);
+  line-height: 1.2;
+}
+
+.g-body {
+  font-family: var(--generic-font-family);
+  font-weight: var(--generic-fw-regular);
+  font-size: var(--generic-fs-body);
+  line-height: 1.45;
+}
+
+.g-body strong,
+.g-body b {
+  font-weight: var(--generic-fw-bold);
+}
+
+.g-lead {
+  font-family: var(--generic-font-family);
+  font-weight: var(--generic-fw-regular);
+  font-size: var(--generic-fs-body);
+  line-height: 1.4;
+}
+
+.g-kpi {
+  font-family: var(--generic-font-family);
+  font-weight: var(--generic-fw-black);
+  font-size: var(--generic-fs-kpi);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.g-kpi-unit {
+  font-family: var(--generic-font-family);
+  font-weight: var(--generic-fw-regular);
+  font-size: var(--generic-fs-body);
+  line-height: 1.3;
+}
+
+.g-footnote {
+  font-family: var(--generic-font-family);
+  font-weight: var(--generic-fw-regular);
+  font-size: var(--generic-fs-footnote);
+  line-height: 1.4;
+}
+
+.g-footer-text {
+  font-family: var(--generic-font-family);
+  font-weight: var(--generic-fw-regular);
+  font-size: var(--generic-fs-footer);
+  line-height: 1.3;
+}
+
+/* ============================================================
+   Theme-scoped color tokens — use .theme-a / .theme-b wrapper
+   ============================================================ */
+
+.theme-a {
+  --fg:            var(--generic-a-text);
+  --fg-secondary:  var(--generic-a-text-secondary);
+  --bg:            var(--generic-a-bg);
+  --surface:       var(--generic-a-surface);
+  --divider:       var(--generic-a-divider);
+  --accent:        var(--generic-a-accent);
+  --accent-soft:   var(--generic-a-accent-light);
+  color: var(--fg);
+  background: var(--bg);
+  font-family: var(--generic-font-family);
+}
+
+.theme-b {
+  --fg:            var(--generic-b-text);
+  --fg-secondary:  var(--generic-b-text-accent);
+  --bg:            var(--generic-b-bg);
+  --surface:       var(--generic-b-card);
+  --surface-light: var(--generic-b-card-light);
+  --divider:       var(--generic-b-divider);
+  --accent:        var(--generic-b-text-label);
+  --accent-soft:   var(--generic-b-text-accent);
+  --arrow:         var(--generic-b-arrow);
+  color: var(--fg);
+  background: radial-gradient(ellipse at 30% 20%,
+                var(--generic-b-bg-gradient) 0%,
+                var(--generic-b-bg) 70%);
+  font-family: var(--generic-font-family);
+}
+
+/* ============================================================
+   Helpers
+   ============================================================ */
+
+.g-accent-bar {
+  display: inline-block;
+  width: 40px;
+  height: 3px;
+  background: var(--accent, var(--generic-red));
+}
+
+.g-divider {
+  border: 0;
+  border-top: 1px solid var(--divider, var(--generic-a-divider));
+  margin: 0;
+}
+
+.g-divider-dotted {
+  border: 0;
+  border-top: 1px dotted var(--generic-b-divider);
+  margin: 0;
+}
+
+.g-bullet-triangle::before {
+  content: "▶";
+  color: var(--generic-red);
+  font-size: 0.7em;
+  margin-right: 0.6em;
+  display: inline-block;
+  transform: translateY(-1px);
+}
+
+.g-bullet-check::before {
+  content: "✓";
+  color: var(--generic-b-text);
+  margin-right: 0.6em;
+  font-weight: var(--generic-fw-bold);
+}
